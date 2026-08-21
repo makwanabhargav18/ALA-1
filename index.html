@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hybrid Secure Messaging System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CRYPTOGRAPHY AND NETWORK SECURITY</h1>
+        <p class="subtitle">Encryption And Decryption</p>
+    </header>
+
+    <div class="container">
+        <!-- Sender Panel -->
+        <div class="panel">
+            <h2>PLAIN TEXT</h2>
+            
+            <div class="form-group">
+                <label for="sender-input">Enter Plain Text:</label>
+                <textarea id="sender-input" placeholder="Type your plain text here..."></textarea>
+            </div>
+
+            <button id="encrypt-btn" type="button">Encrypt Message</button>
+
+            <div class="form-group">
+                <label for="aes-encrypted">AES Encrypted Message :</label>
+                <textarea id="aes-encrypted" readonly></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="rsa-encrypted">RSA Encrypted AES Key :</label>
+                <textarea id="rsa-encrypted" readonly></textarea>
+            </div>
+        </div>
+
+        <!-- Recipient Panel -->
+        <div class="panel">
+            <h2>Output</h2>
+
+            <button id="decrypt-btn" type="button">Decrypt Message</button>
+
+            <div class="form-group">
+                <label for="recovered-key">Recovered AES Key :</label>
+                <textarea id="recovered-key" readonly></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="final-decrypted">Final Decrypted Message :</label>
+                <textarea id="final-decrypted" readonly></textarea>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
